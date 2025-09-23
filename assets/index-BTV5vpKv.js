@@ -96,7 +96,7 @@ Error generating stack: `+n.message+`
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const l2=[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20",key:"13o1zl"}],["path",{d:"M2 12h20",key:"9i4pu4"}]],s2=_e("globe",l2);/**
+Hey, ich bin Ali. Ein junger Bewerber mit Drive und Lust, neue Wege zu gehen. Was mich ausmacht: Ich packe Dinge direkt an, lerne schnell und arbeite gerne im Team. Technik und neue Ideen faszinieren mich, deshalb will ich mich in einem starken Unternehmen einbringen, mich weiterentwickeln und zeigen, was ich draufhabe.
  * @license lucide-react v0.510.0 - ISC
  *
  * This source code is licensed under the ISC license.
